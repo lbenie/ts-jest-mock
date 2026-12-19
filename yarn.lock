@@ -2528,25 +2528,25 @@
   dependencies:
     "@sinonjs/commons" "^3.0.1"
 
-"@stryker-mutator/api@10.1.1":
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/@stryker-mutator/api/-/api-10.1.1.tgz#f345616517e5100cbcf4dac78d4b69fe7dd3a1d1"
-  integrity sha512-3s/ECsrD1Tf1WEB7amBk0HxjN7zgkabKvmqnI2C831rTNszJ6o2HoV9PVxtElDEWxb2+t4iavK5x25G+DTUOUA==
+"@stryker-mutator/api@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@stryker-mutator/api/-/api-10.2.0.tgz#36096ad3a1bc96aa81f24f5b827d918ba26e528b"
+  integrity sha512-Yx2Ypy24tOrs2zbsAf0YZ2IzXliZLa9ujZvUSi/66u2SqwZaLz9mwD9vKMm2RaOWESqvz06af/uDPYHpTN694w==
   dependencies:
     mutation-testing-metrics "3.8.4"
     mutation-testing-report-schema "3.8.4"
     tslib "~2.8.0"
     typed-inject "~5.0.0"
 
-"@stryker-mutator/core@10.1.1":
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/@stryker-mutator/core/-/core-10.1.1.tgz#a383305dd719c7a29456c886149826a323100459"
-  integrity sha512-4xJAOCw9utJMLyrTk9gINi434tBxnyuwt8lU/InyoKagKd2/zh/2ui7ncWoD0qZeJrxClYzblg8iUh5ewBAB3Q==
+"@stryker-mutator/core@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@stryker-mutator/core/-/core-10.2.0.tgz#0306e70ef58015587aa0b35af1a5c4511a5e03e7"
+  integrity sha512-FvvSY6v7E8fDAJVpKy1AToK/gDP7NHV1hihkNoBhpbg9+mXfx/dgMz7jXo9CUQCk2Kc5cm4CKR4MpXCGJPvMXA==
   dependencies:
     "@inquirer/prompts" "^8.0.0"
-    "@stryker-mutator/api" "10.1.1"
-    "@stryker-mutator/instrumenter" "10.1.1"
-    "@stryker-mutator/util" "10.1.1"
+    "@stryker-mutator/api" "10.2.0"
+    "@stryker-mutator/instrumenter" "10.2.0"
+    "@stryker-mutator/util" "10.2.0"
     ajv "~8.20.0"
     chalk "~5.6.0"
     commander "~14.0.0"
@@ -2554,6 +2554,7 @@
     emoji-regex "~10.6.0"
     execa "~9.6.0"
     json-rpc-2.0 "^1.7.0"
+    jsonc-parser "^3.3.1"
     lodash.groupby "~4.6.0"
     minimatch "~10.2.4"
     mutation-server-protocol "~0.4.0"
@@ -2570,10 +2571,10 @@
     typed-inject "~5.0.0"
     typed-rest-client "~2.3.0"
 
-"@stryker-mutator/instrumenter@10.1.1":
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/@stryker-mutator/instrumenter/-/instrumenter-10.1.1.tgz#9e1b43c795442620cb8dde4b8554fd0c4cd5d9af"
-  integrity sha512-Vyude2i8LhDciLV1q6J55KtdA7gZpRuMfZcBcmWV6hLHAvWocoPKnCKc5BlZt1mwGWkX3Olc0457I7Ue6F1WEg==
+"@stryker-mutator/instrumenter@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@stryker-mutator/instrumenter/-/instrumenter-10.2.0.tgz#0d436dccc5e794527c050e3aa1c2514c88bb5248"
+  integrity sha512-GA2efjjrPL+Yh42ZJhP9Zo6vCLI9YHtY8tZEPs+4oBrL+wNu1ZA41gsl63o6FImDaBjUELMbIj7SM9haXPANXw==
   dependencies:
     "@babel/core" "~8.0.0"
     "@babel/generator" "~8.0.0"
@@ -2583,27 +2584,27 @@
     "@babel/preset-react" "~8.0.0"
     "@babel/preset-typescript" "~8.0.0"
     "@babel/traverse" "~8.0.4"
-    "@stryker-mutator/api" "10.1.1"
-    "@stryker-mutator/util" "10.1.1"
+    "@stryker-mutator/api" "10.2.0"
+    "@stryker-mutator/util" "10.2.0"
     angular-html-parser "~10.11.0"
     semver "~7.8.0"
     tslib "2.8.1"
     weapon-regex "~2.0.0"
 
-"@stryker-mutator/jest-runner@10.1.1":
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/@stryker-mutator/jest-runner/-/jest-runner-10.1.1.tgz#6cea8569bc5ce8e34daf04b0cc19b7cf056f9cdc"
-  integrity sha512-/Zsog+SkmuiS6ouA3WDM+ab/7lIkplCwlGslIBhSXP0L1L89mZ6JUVAyj3vAqTXhn+T6UKizzL8jCOTelpwqRQ==
+"@stryker-mutator/jest-runner@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@stryker-mutator/jest-runner/-/jest-runner-10.2.0.tgz#d311b12c8b988975c934684e5b0a40aa2cd6824d"
+  integrity sha512-kjCK6qeOGLRG4GyLcHurfqrf8MijjQ39gnaAx6mDkV6/nMu7THDIjwJQJyinMpErnsAQMzZIgDvdG/M7DJtp3Q==
   dependencies:
-    "@stryker-mutator/api" "10.1.1"
-    "@stryker-mutator/util" "10.1.1"
+    "@stryker-mutator/api" "10.2.0"
+    "@stryker-mutator/util" "10.2.0"
     semver "~7.8.0"
     tslib "~2.8.0"
 
-"@stryker-mutator/util@10.1.1":
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/@stryker-mutator/util/-/util-10.1.1.tgz#8b239db1264090676ecab3f4cad4fd2744308765"
-  integrity sha512-Z0zDzsmhoSykE1gT3DvD1knFxySgNMfBlpSSs1j87kWvjEMfeMqfLOk0bqEPRg/rTFIUNSEXLZapxePUhZmfZA==
+"@stryker-mutator/util@10.2.0":
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/@stryker-mutator/util/-/util-10.2.0.tgz#7a91372b774af05c47595610a05f2c8a8a8ec234"
+  integrity sha512-qO4brQ7IlXiQSBSh6hF9NRdNJ9jwBI4dX5+QS4Qq5DhXoMcW/2GWcEBMWHlEUzw4lcIR/lr7H4+8XQikymaOsg==
 
 "@tsconfig/node10@^1.0.7":
   version "1.0.9"
@@ -5190,6 +5191,11 @@ json5@^2.2.3:
   version "2.2.3"
   resolved "https://registry.yarnpkg.com/json5/-/json5-2.2.3.tgz#78cd6f1a19bdc12b73db5ad0c61efd66c1e29283"
   integrity sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==
+
+jsonc-parser@^3.3.1:
+  version "3.3.1"
+  resolved "https://registry.yarnpkg.com/jsonc-parser/-/jsonc-parser-3.3.1.tgz#f2a524b4f7fd11e3d791e559977ad60b98b798b4"
+  integrity sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==
 
 jsonfile@^6.0.1:
   version "6.1.0"
