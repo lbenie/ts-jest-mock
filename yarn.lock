@@ -3585,10 +3585,10 @@ conventional-changelog-angular@^9.0.0:
   dependencies:
     "@conventional-changelog/template" "^1.4.0"
 
-conventional-changelog-conventionalcommits@10.4.2:
-  version "10.4.2"
-  resolved "https://registry.yarnpkg.com/conventional-changelog-conventionalcommits/-/conventional-changelog-conventionalcommits-10.4.2.tgz#793221aa9a287f210a2f666747c895651b8d028d"
-  integrity sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==
+conventional-changelog-conventionalcommits@10.4.3:
+  version "10.4.3"
+  resolved "https://registry.yarnpkg.com/conventional-changelog-conventionalcommits/-/conventional-changelog-conventionalcommits-10.4.3.tgz#8fca0b929d8923ae4386b33258180434203521b0"
+  integrity sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==
   dependencies:
     "@conventional-changelog/template" "^1.4.2"
 
